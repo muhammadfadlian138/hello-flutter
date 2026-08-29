@@ -1,87 +1,45 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
+# =========================================================
+# Flutter / Dart generated files
+# =========================================================
 
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
-/coverage/
-
-# Symbolication related
-app.*.symbols
-
-# Obfuscation related
-app.*.map.json
-
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
-
-######################################Google:
-
-# -------------------------------------------------------------------------
-# Flutter/Dart Built-in & Generated Files
-# -------------------------------------------------------------------------
-# The Tool-specific cache and generated files
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
 .packages
 .pub-cache/
 .pub/
-
-# Build artifacts (where your compiled apps go)
 build/
+coverage/
 
-# Ephemeral web results
+# Web plugin symlinks
 .plugin_symlinks/
 
-# -------------------------------------------------------------------------
-# Android Specifics
-# -------------------------------------------------------------------------
+# Generated documentation
+doc/api/
+
+
+# =========================================================
+# Android
+# =========================================================
+
 *.apk
 *.ap_
 *.aab
 
-# Local configuration files containing paths to your SDKs (Do NOT commit)
 android/local.properties
 android/key.properties
+
+android/app/debug/
+android/app/profile/
+android/app/release/
+
 android/flutter_plugin_actions/
 
-# -------------------------------------------------------------------------
-# iOS/macOS Specifics
-# -------------------------------------------------------------------------
-# Pods/ - Only uncomment if you do not want to sync your CocoaPods dependencies
-# Pods/
 
-.main.xcodeproj/
+# =========================================================
+# iOS / macOS generated files
+# =========================================================
+
 ios/.generated/
 ios/Flutter/App.framework
 ios/Flutter/Flutter.framework
@@ -90,28 +48,41 @@ ios/Flutter/GeneratedPluginRegistrant.h
 ios/Flutter/GeneratedPluginRegistrant.m
 ios/Flutter/ephemeral/
 
-# macOS desktop specific build artifacts
 macos/Flutter/ephemeral/
 
-# -------------------------------------------------------------------------
-# IDEs and Editors
-# -------------------------------------------------------------------------
-# JetBrains / IntelliJ / Android Studio
+
+# =========================================================
+# IDEs
+# =========================================================
+
 .idea/
 *.iml
 *.ipr
 *.iws
 
-# Visual Studio Code
 .vscode/
 
-# System-specific files (e.g., macOS folder attributes)
+
+# =========================================================
+# Editor temporary files
+# =========================================================
+
+*.swp
+*.swo
+*~
+.history/
+.atom/
+
+
+# =========================================================
+# Logs and miscellaneous
+# =========================================================
+
+*.log
+*.pyc
+*.class
+
 .DS_Store
 
-# -------------------------------------------------------------------------
-# Optional / Secrets (Highly Recommended)
-# -------------------------------------------------------------------------
-# If you use .env files to manage sensitive API keys or credentials
 .env
 .env.*
-
